@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meine Beispiel-Webseite</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #a2c2e4, #f6f6f6);
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        header {
+            background: #003366;
+            color: white;
+            padding: 20px;
+        }
+        main {
+            padding: 30px;
+        }
+        img {
+            max-width: 300px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 6px rgba(0,0,0,0.2);
+        }
+        button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            background: #003366;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #0055aa;
+        }
+        footer {
+            margin-top: 40px;
+            padding: 10px;
+            font-size: 14px;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Willkommen auf meiner Webseite 🌐</h1>
+    </header>
+    <main>
+        <p>Dies ist eine Beispielseite, die komplett mit HTML, CSS und JavaScript erstellt wurde.</p>
+        <img src="https://via.placeholder.com/300" alt="Beispielbild">
+        <br>
+        <button onclick="zeigeNachricht()">Klick mich</button>
+    </main>
+    <footer>
+        © 2025 – Meine erste Webseite
+    </footer>
+
+    <script>
+        function zeigeNachricht() {
+            alert("Hallo! 🎉 Du hast den Button geklickt.");
+        }
+    </script>
+</body>
+</html>
